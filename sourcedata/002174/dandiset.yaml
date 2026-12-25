@@ -1,0 +1,213 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+acknowledgement: 'CSA and FS were supported by the Else-Kröner-Fresenius Doctoral
+  College of the University Medical Center Göttingen. CSA, FS and HZK were supported
+  by the German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes).
+  MS was supported by the Boehringer Ingelheim Foundation.
+
+  This work was supported by the Bundesministerium für Bildung und Forschung (BMBF,
+  Federal Ministry of Education and Research) grant 01GQ0811, 01GQ1005B, 01GQ0922;
+  Volkswagen Foundation ZN2632 & "Niedersächsisches Vorab". Deutsche Forschungsgemeinschaft
+  (DFG, German Research Foundation https://www.dfg.de/en) under Germany''s Excellence
+  Strategy - EXC 2067/1- 390729940 (to FW), and Project ID 528760423 (CRC 1690) (to
+  AN and FW).'
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: 'Adler, Cyprian S.; Schwarz, Friedrich; Kerger, Hannah Zoé; Sreekrishnapurath
+  Variyam, Hari Prasad; Ruschmeyer, Tabea Selam; Bode, Laslo Addy; Schönekeß, Markus;
+  Barbéry, Joséphine; Schottdorf, Manuel; Neef, Andreas (2026) NeuroDisco: spike trains
+  of cortical cultures under patterned light stimulation (Version draft) [Data set].
+  DANDI Archive. https://dandiarchive.org/dandiset/002174/draft'
+contributor:
+- identifier: 0009-0005-0135-119X
+  includeInCitation: true
+  name: Adler, Cyprian S.
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- email: friedrich.schwarz@uni-goettingen.de
+  identifier: 0009-0001-1167-8365
+  includeInCitation: true
+  name: Schwarz, Friedrich
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- identifier: 0009-0002-7282-508X
+  includeInCitation: true
+  name: Kerger, Hannah Zoé
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0002-4205-4213
+  includeInCitation: true
+  name: Sreekrishnapurath Variyam, Hari Prasad
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Ruschmeyer, Tabea Selam
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0009-0004-1818-1310
+  includeInCitation: true
+  name: Bode, Laslo Addy
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Schönekeß, Markus
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0009-0009-7404-320X
+  includeInCitation: true
+  name: Barbéry, Joséphine
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0002-5468-4255
+  includeInCitation: true
+  name: Schottdorf, Manuel
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- email: aneef@gwdg.de
+  identifier: 0000-0003-4445-7478
+  includeInCitation: true
+  name: Neef, Andreas
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- identifier: https://ror.org/03zcxha54
+  includeInCitation: false
+  name: Else Kröner-Fresenius-Stiftung
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/05xwwfy96
+  includeInCitation: false
+  name: German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/03tx8dq56
+  includeInCitation: false
+  name: Boehringer Ingelheim Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ0811
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ1005B
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ0922
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: ZN2632
+  identifier: https://ror.org/03bsmfz84
+  includeInCitation: false
+  name: Volkswagen Foundation (Niedersächsisches Vorab)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: EXC 2067/1 - 390729940
+  identifier: https://ror.org/018mejw64
+  includeInCitation: false
+  name: Deutsche Forschungsgemeinschaft (DFG)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 528760423 (CRC 1690)
+  identifier: https://ror.org/018mejw64
+  includeInCitation: false
+  name: Deutsche Forschungsgemeinschaft (DFG)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2026-12-12T00:52:14.821444+00:00'
+description: 'Spike-sorted units of the nine recordings behind the data figures of
+  the NeuroDisco preprint. Primary cortical cultures of newborn mice (P0), transduced
+  with AAV2/9-hSyn-hChR2(H134R)-EYFP, were recorded on microelectrode arrays while
+  a 16 x 16 LED panel showed light patterns. One NWB file per recording holds the
+  spike times and names of the sorted units, every frame the LED panel showed, synced
+  to the recording, and the stimulation blocks with the voltage of the LED driver,
+  which sets the light power. The code that makes the figures from these files is
+  https://github.com/goecidbn/neurodisco_paper.
+
+
+  Version 1 holds what the figures need: the waveform columns of the units table are
+  NaN. A later version might add the waveforms in volts.
+
+
+  All procedures were performed in accordance with German law on animal research and
+  registered with the animal protection offices of the University Medical Center Göttingen
+  and the University of Göttingen under the licenses T 23.13 and T2-2025.'
+ethicsApproval:
+- identifier: T 23.13
+  schemaKey: EthicsApproval
+- identifier: T2-2025
+  schemaKey: EthicsApproval
+id: DANDI:002174/draft
+identifier: DANDI:002174
+keywords:
+- cortical culture
+- microelectrode array
+- optogenetics
+- channelrhodopsin
+- patterned light stimulation
+- receptive fields
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/002174/versions/draft/assets/
+name: 'NeuroDisco: spike trains of cortical cultures under patterned light stimulation'
+relatedResource:
+- identifier: doi:10.64898/2026.11.08.764989
+  name: 'NeuroDisco: Interfacing neuronal populations - cell by cell, millisecond
+    by millisecond, day by day'
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://doi.org/10.64898/2026.11.08.764989
+- name: 'NeuroDisco: code of the figures'
+  relation: dcite:IsReferencedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/goecidbn/neurodisco_paper
+- identifier: doi:10.5281/zenodo.25140158
+  name: 'NeuroDisco: code of the figures (all versions)'
+  relation: dcite:IsReferencedBy
+  repository: Zenodo
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://doi.org/10.5281/zenodo.25140158
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002174/draft
+version: draft
+wasGeneratedBy: []
